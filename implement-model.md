@@ -12,11 +12,11 @@ Create a new Java Maven Project. Add the Ogumi model library as dependency in yo
 <dependency>
   <groupId>com.naymspace.ogumi</groupId>
   <artifactId>ogumi-model</artifactId>
-  <version>1.2.1-SNAPSHOT</version>
+  <version>1.2-SNAPSHOT</version>
   <type>jar</type>
 </dependency>
 ```
-*Use the maven repository https://nexus.services.naymspace.de/content/repositories/snapshots/ until the model library is published on MavenCentral*
+**Please make sure you have `com.naymspace.ogumi:ogumi-model:1.2-SNAPSHOT` in your local mvn repository**
 
 **or use the library that is contained in the server repository in the `/libs` directory**
 
