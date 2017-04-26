@@ -28,8 +28,6 @@ Create a new Java Maven Project. Add the Ogumi model library as dependency in yo
     </distributionManagement>
 ```
 
-**or use the library that is contained in the server repository in the `/libs` directory**
-
 ## Extending the `AbstractModel`
 
 Now you can start implementing a new model. Create a class for your model, it should extend
