@@ -16,7 +16,7 @@ Create a new Java Maven Project. Add the Ogumi model library as dependency in yo
   <type>jar</type>
 </dependency>
 ```
-**Please make sure you have `com.naymspace.ogumi:ogumi-model:1.2-SNAPSHOT` in your local mvn repository**
+**Please make sure you added the artefact server `https://artefacts.naymspace.de/repository`**
 
 **or use the library that is contained in the server repository in the `/libs` directory**
 
