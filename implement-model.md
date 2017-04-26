@@ -18,6 +18,16 @@ Create a new Java Maven Project. Add the Ogumi model library as dependency in yo
 ```
 **Please make sure you added the artefact server `https://artefacts.naymspace.de/repository`**
 
+```
+<distributionManagement>
+        <repository>
+          <id>naymspace-snapshots</id>
+          <name>naymspace-snapshots</name>
+          <url>https://artefacts.naymspace.de/repository/snapshots</url>
+        </repository>
+    </distributionManagement>
+```
+
 **or use the library that is contained in the server repository in the `/libs` directory**
 
 ## Extending the `AbstractModel`
